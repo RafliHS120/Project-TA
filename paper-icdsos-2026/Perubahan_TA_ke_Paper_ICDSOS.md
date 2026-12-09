@@ -18,7 +18,7 @@ Catatan pribadi Rafli, bukan isi PPT. Dasar perbandingan: `Draft TA Pasca SE.md`
 | 6 | "Struktur nyata tetapi lemah" | "Struktur **lemah**" (kata *real* dihapus) | Penyuntingan integritas sebelum review |
 | 7 | Konsumsi "tinggi sekaligus sangat timpang" | "*Right-skewed*" | Sama; "timpang" tidak diukur dengan indeks ketimpangan |
 | 8 | Keterbatasan konversi ditulis "lebih tinggi dari sebenarnya, terutama 450 VA" | Dibedakan: 900 VA dan ≥1,300 VA terlalu tinggi karena penyederhanaan tarif; 40.87% RT 450 VA melampaui kapasitas meteran karena sebab yang tidak dapat diketahui | Penyuntingan integritas |
-| 9 | — | Ditambah alasan kenapa tipologi, bukan regresi (regresi = bagaimana konsumsi berubah; tipologi = kelompok diskret untuk program) | Komentar reviewer di dalam dokumen |
+| 9 | Celah penelitian: belum ada tipologi RT | Dipertegas alasan kenapa tipologi, bukan regresi (regresi = bagaimana konsumsi berubah; tipologi = kelompok diskret untuk program) | Komentar reviewer di dalam dokumen |
 
 ## 2. Perubahan bentuk (cukup tahu)
 
