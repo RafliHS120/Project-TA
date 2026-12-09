@@ -192,6 +192,12 @@ Lima komentar reviewer OJS adalah petunjuk terbaik tentang apa yang akan ditanya
 
 **Status:** kalimat terakhir adalah **[PENALARAN]**, belum diuji. Boleh dihilangkan bila ragu.
 
+### Q24 ★★ · Is this from your thesis? What changed after the review?
+
+> "Yes, this paper is based on my diploma thesis at Politeknik Statistika STIS, supervised by Dr. Fitri Kartiasih. The data and main results are the same. After the review, we added sensitivity checks, treated AC ownership as a descriptive benchmark rather than evidence, and withdrew the cooling recommendation for the low-consumption cluster."
+
+**Rincian:** lihat `Perubahan_TA_ke_Paper_ICDSOS.md`.
+
 ---
 
 ## 6. Hal yang **tidak boleh** diucapkan
