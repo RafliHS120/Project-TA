@@ -11,7 +11,7 @@ Paper konferensi yang diturunkan dari Tugas Akhir, disubmit ke *Joint Internatio
 | DOI | [10.34123/icdsos.v2026i1.1004](https://doi.org/10.34123/icdsos.v2026i1.1004) |
 | Halaman terbitan | <https://proceedings.stis.ac.id/icdsos/article/view/1004> |
 
-Versi yang dikutip adalah versi terbit di tautan di atas. Dokumen rev4 di folder ini adalah versi yang diunggah ke OJS; kesamaannya dengan versi terbit belum dibandingkan.
+Versi yang dikutip adalah versi terbit di tautan di atas. Dokumen rev4 di folder ini adalah versi yang diunggah ke OJS; teks dan angkanya sudah dibandingkan dengan versi terbit dan sama, kecuali rujukan dalam kalimat (`table 1`, `figure 1`) yang di versi terbit memakai huruf kapital, serta tambahan kepala halaman, DOI, dan nomor halaman.
 
 ## Dokumen
 
