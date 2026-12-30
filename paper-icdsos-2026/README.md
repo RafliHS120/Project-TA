@@ -7,7 +7,11 @@ Paper konferensi yang diturunkan dari Tugas Akhir, disubmit ke *Joint Internatio
 | ID submission | 1004 |
 | Judul | Household Electricity Consumption Clustering for Targeted Energy Efficiency Policies in Jakarta |
 | Penulis | Rafli Hibriansyah Siregar, Fitri Kartiasih |
-| Status | Revisi diunggah 19 Nov 2026, menunggu keputusan akhir Dewan Editorial |
+| Status | **Terbit** 28 Des 2026 di prosiding ICDSOS, Vol. 2026 No. 1, hlm. 1149–1164 (ISSN 2809-9842) |
+| DOI | [10.34123/icdsos.v2026i1.1004](https://doi.org/10.34123/icdsos.v2026i1.1004) |
+| Halaman terbitan | <https://proceedings.stis.ac.id/icdsos/article/view/1004> |
+
+Versi yang dikutip adalah versi terbit di tautan di atas. Dokumen rev4 di folder ini adalah versi yang diunggah ke OJS; kesamaannya dengan versi terbit belum dibandingkan.
 
 ## Dokumen
 
@@ -16,6 +20,9 @@ Paper konferensi yang diturunkan dari Tugas Akhir, disubmit ke *Joint Internatio
 | `Household_Electricity_Consumption_Clustering_revA.docx` | Dokumen resmi. Versi Bu Fitri (30 Okt) + Bagian A paket revisi |
 | `Household_Electricity_Consumption_Clustering_revA.md` | Salinan Markdown untuk pembandingan antarversi; bukan dokumen resmi |
 | `Household_Electricity_Consumption_Clustering_rev4_submitted.docx` | **Dokumen yang diunggah ke OJS.** revA + Bagian B, C, D, disetujui dan ditata ulang Bu Fitri |
+| `Persiapan_QA_ICDSOS_1004.md` | Persiapan tanya jawab presentasi |
+| `Perubahan_TA_ke_Paper_ICDSOS.md` | Daftar perubahan dari TA ke paper |
+| `Speaker_Manuscript_ICDSOS_2026_Rafli.docx` | Teks ucapan presentasi per slide |
 | `Revision_Form_ICDSOS_1004_signed.pdf` | Revision Form sembilan baris, ditandatangani Bu Fitri sebagai *corresponding author* |
 
 ## Silsilah versi
